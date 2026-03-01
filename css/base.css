@@ -1,0 +1,125 @@
+/* Fontes */
+@font-face {
+  font-family: "CelticGaramondLocal";
+  src: url("../assents/fonts/celtic/CELTG___.TTF") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GreekFreakLocal";
+  src: url("../assents/fonts/greek/Greek-Freak.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NorseLocal";
+  src: url("../assents/fonts/nordic/Norse.otf") format("opentype");
+  font-display: swap;
+}
+
+/* Reset básico */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: #060606;
+  color: #f2f2f2;
+  overflow-x: hidden;
+}
+
+/* Variáveis globais */
+:root {
+  --font-body:
+    "Montserrat", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --font-display:
+    "Montserrat", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+  --bg-vivid: #222;
+  --bg-deep: #0b0b0b;
+  --fg: #f2f2f2;
+  --muted: rgba(242, 242, 242, 0.7);
+
+  --texture-url: none;
+
+  --topbar-h: 64px;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Topbar */
+.topbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: var(--topbar-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 50;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+.topbar .back,
+.topbar .brand {
+  pointer-events: auto;
+}
+
+.topbar .back {
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.topbar .back:hover {
+  opacity: 1;
+}
+
+.topbar .brand {
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+/* Estados */
+body[data-state="home"] .view {
+  display: none;
+}
+
+body[data-state="open"] .home {
+  display: none;
+}
+
+body[data-state="open"] .topbar {
+  opacity: 1;
+  transform: translateY(0);
+}

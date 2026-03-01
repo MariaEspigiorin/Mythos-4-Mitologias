@@ -1,0 +1,39 @@
+/* Tema celta */
+body[data-myth="celtic"] {
+  --bg-vivid: #1aa37a;
+  --bg-deep: #062016;
+  --texture-url: url("../assents/textures/celtic.png");
+
+  --font-display: "CelticGaramondLocal", "Crimson Text", serif;
+  --font-body: "Crimson Text", serif;
+}
+
+/* Tema grego */
+body[data-myth="greek"] {
+  --bg-vivid: #d8a62a;
+  --bg-deep: #1a1306;
+  --texture-url: url("../assents/textures/greek.png");
+
+  --font-display: "GreekFreakLocal", "Lora", serif;
+  --font-body: "Lora", serif;
+}
+
+/* Tema nordico */
+body[data-myth="nordic"] {
+  --bg-vivid: #1f4aa8;
+  --bg-deep: #070c16;
+  --texture-url: url("../assents/textures/nordic.png");
+
+  --font-display: "NorseLocal", "Montserrat", sans-serif;
+  --font-body: "Montserrat", sans-serif;
+}
+
+/* Tema japones */
+body[data-myth="japanese"] {
+  --bg-vivid: #c0262c;
+  --bg-deep: #160607;
+  --texture-url: url("../assents/textures/japanese.png");
+
+  --font-display: "Shojumaru", serif;
+  --font-body: "Noto Sans JP", sans-serif;
+}

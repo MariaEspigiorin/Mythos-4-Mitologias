@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mythos — 4 Mitologias</title>
+
+  <link rel="icon" href="./assents/icons/favicon.ico" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Lora:wght@400;600;700&family=Montserrat:wght@300;400;600;700&family=Noto+Sans+JP:wght@300;400;600;700&family=Shojumaru&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/themes.css" />
+  <link rel="stylesheet" href="./css/home.css" />
+  <link rel="stylesheet" href="./css/myth.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+
+</head>
+
+<body data-state="home" data-myth="">
+  <header class="topbar" aria-label="Topo">
+    <button class="back" type="button" data-action="back" aria-label="Voltar para as mitologias">
+      Voltar
+    </button>
+
+    <div class="brand" aria-label="Marca">
+      Mythos — 4 Mitologias
+    </div>
+  </header>
+
+  <main class="home" aria-label="Seleção de mitologias">
+    <section class="strips" aria-label="Mitologias">
+      <button class="strip" type="button" data-myth="celtic">
+        <div class="strip__inner">
+          <h1 class="strip__title">Celta</h1>
+          <p class="strip__subtitle">Florestas, símbolos e lendas antigas</p>
+          <p class="strip__tag">Explorar</p>
+        </div>
+      </button>
+
+      <button class="strip" type="button" data-myth="greek">
+        <div class="strip__inner">
+          <h1 class="strip__title">Grega</h1>
+          <p class="strip__subtitle">Deuses, heróis e destino</p>
+          <p class="strip__tag">Explorar</p>
+        </div>
+      </button>
+
+      <button class="strip" type="button" data-myth="nordic">
+        <div class="strip__inner">
+          <h1 class="strip__title">Nórdica</h1>
+          <p class="strip__subtitle">Runas, gelo e ruínas</p>
+          <p class="strip__tag">Explorar</p>
+        </div>
+      </button>
+
+      <button class="strip" type="button" data-myth="japanese">
+        <div class="strip__inner">
+          <h1 class="strip__title">Japonesa</h1>
+          <p class="strip__subtitle">Espíritos, tradição e silêncio</p>
+          <p class="strip__tag">Explorar</p>
+        </div>
+      </button>
+    </section>
+  </main>
+
+  <section class="view" aria-label="Conteúdo da mitologia">
+    <section class="hero" aria-label="Hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__texture"></div>
+        <div class="hero__mist"></div>
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__titleWrap">
+
+        </div>
+
+        <!-- Futuro 3D -->
+        <div class="hero__center">
+          <img class="hero__composition" data-hero-composition src="./assents/img/celtic-composition.png" alt="Composição central da mitologia" />
+        </div>
+
+        <p class="hero__desc" data-hero-desc>
+          Uma visão imersiva das origens, símbolos e figuras centrais desta mitologia.
+        </p>
+
+        <div class="hero__scrollHint" aria-hidden="true">
+          role para explorar
+        </div>
+      </div>
+    </section>
+
+    <!-- NAV de seções (discreto) -->
+    <nav class="sectionNav" aria-label="Navegação de seções">
+      <button type="button" class="sectionNav__item" data-goto="#historia">História</button>
+      <button type="button" class="sectionNav__item" data-goto="#cosmovisao">Cosmovisão</button>
+      <button type="button" class="sectionNav__item" data-goto="#deuses">Figuras</button>
+      <button type="button" class="sectionNav__item" data-goto="#simbolos">Símbolos</button>
+      <button type="button" class="sectionNav__item" data-goto="#final">Final</button>
+    </nav>
+
+    <!-- SEÇÕES -->
+    <section class="content">
+      <section class="block" id="historia" data-reveal>
+        <header class="block__head">
+          <p class="block__kicker">THE ORIGIN</p>
+          <h3 class="block__title">História</h3>
+        </header>
+        <div class="block__body" data-content="historia">
+          <p>Texto introdutório sobre a origem e o contexto cultural. Aqui você vai inserir conteúdo real depois.</p>
+        </div>
+      </section>
+
+      <section class="block" id="cosmovisao" data-reveal>
+        <header class="block__head">
+          <p class="block__kicker">WORLDVIEW</p>
+          <h3 class="block__title">Cosmovisão</h3>
+        </header>
+        <div class="block__body" data-content="cosmovisao">
+          <p>Como este povo explicava o mundo, o sagrado, a natureza e o destino.</p>
+        </div>
+      </section>
+
+      <section class="block" id="deuses" data-reveal>
+        <header class="block__head">
+          <p class="block__kicker">FIGURES</p>
+          <h3 class="block__title">Figuras centrais</h3>
+        </header>
+        <div class="block__body" data-content="figuras">
+          <p>Deuses, heróis, espíritos, criaturas e arquétipos principais.</p>
+        </div>
+      </section>
+
+      <section class="block" id="simbolos" data-reveal>
+        <header class="block__head">
+          <p class="block__kicker">SYMBOLS</p>
+          <h3 class="block__title">Símbolos</h3>
+        </header>
+        <div class="block__body" data-content="simbolos">
+          <p>Símbolos e elementos visuais marcantes (com grid depois).</p>
+        </div>
+      </section>
+
+      <section class="block block--final" id="final" data-reveal>
+        <div class="final">
+          <p class="final__quote">O mito não explica apenas o passado, ele dá forma ao que sentimos no presente.</p>
+          <button class="final__cta" type="button" data-action="back">Voltar às mitologias</button>
+        </div>
+      </section>
+    </section>
+  </section>
+</body>
+
+</html>

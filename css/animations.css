@@ -1,0 +1,26 @@
+/* Base para reveal */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+/* Estados do topo */
+body[data-state="open"] .topbar {
+  transition:
+    opacity 280ms ease,
+    transform 280ms ease;
+}
+.block.is-dim {
+  opacity: 0.55;
+  filter: saturate(0.85);
+  transform: translateY(8px);
+  transition:
+    opacity 260ms ease,
+    transform 260ms ease,
+    filter 260ms ease;
+}
+
+.block.is-focus {
+  opacity: 1;
+  transform: translateY(0);
+}
