@@ -1,22 +1,22 @@
 const mythData = {
   celtic: {
     bodyAttr: "celtic",
-    composition: "../assents/img/celtic-composition.png",
+    composition: "./assents/img/celtic-composition.png",
     desc: "Uma visão imersiva das origens, símbolos e figuras centrais desta mitologia.",
   },
   greek: {
     bodyAttr: "greek",
-    composition: "../assents/img/greek-composition.png",
+    composition: "./assents/img/greek-composition.png",
     desc: "Deuses, heróis e narrativas que moldaram o Ocidente.",
   },
   nordic: {
     bodyAttr: "nordic",
-    composition: "../assents/img/nordic-composition.png",
+    composition: "./assents/img/nordic-composition.png",
     desc: "Runas, frio e lendas onde o destino é inevitável.",
   },
   japanese: {
     bodyAttr: "japanese",
-    composition: "../assents/img/japanese-composition.png",
+    composition: "./assents/img/japanese-composition.png",
     desc: "Tradição, espiritualidade e histórias que atravessam séculos.",
   },
 };
